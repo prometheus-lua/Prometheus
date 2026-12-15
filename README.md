@@ -195,3 +195,8 @@ Full license text: [Prometheus License](https://github.com/prometheus-lua/Promet
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient" />
 
 </div>
+
+## See also
+
+[Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) — commercial Lua/Luau virtualizer with GUI, CLI, and API.
+
